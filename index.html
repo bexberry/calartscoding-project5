@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tide Tracker</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- favicon -->
+  <link rel="icon" type="image/png" href="images/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+  <link rel="shortcut icon" href="images/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Tide Tracker" />
+  <link rel="manifest" href="images/site.webmanifest" />
+</head>
+<body>
+  <!-- Everything visual is drawn into this SVG by script.js -->
+  <svg id="chart">
+    <g id="water">
+      <path id="wave-back" class="wave wave-back"></path>
+      <path id="wave-front" class="wave wave-front"></path>
+    </g>
+    <g id="plot"></g>
+  </svg>
+
+  <button id="prev" class="nav-arrow" aria-label="Previous day">&#8249;</button>
+  <button id="next" class="nav-arrow" aria-label="Next day">&#8250;</button>
+
+  <header>
+    <h1>Tide Tracker</h1>
+    <p id="location">Los Angeles, CA</p>
+    <p id="date"></p>
+    <p id="time"></p>
+    <button id="today" class="today-btn">Today</button>
+  </header>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>
